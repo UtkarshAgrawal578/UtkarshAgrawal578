@@ -7,11 +7,8 @@
 <br/>
 
 <div align="center">
- 
- 🌱 I'm Utkarsh Agrawal, a passionate software developer, crafting sleek Web Apps with expertise in React JS, React Native, Next JS 14, Firebase, Node JS, Express JS, MongoDb and more.
-
-
- </div>
+ 🌱 I'm Utkarsh Agrawal, a passionate software developer, crafting sleek Web Apps with expertise in React JS, Next JS 14, Firebase, Node JS, Express JS, MongoDb and more.
+</div>
  
 <div align="center"> 
   <a href="mailto:utkarshagrawal5678@gmail.com">
