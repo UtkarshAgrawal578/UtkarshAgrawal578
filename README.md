@@ -8,7 +8,7 @@
 
 <div align="center">
  
- 🌱 I'm U, a passionate software developer, crafting sleek Web and Mobile Apps with expertise in React JS, React Native, Next JS 14, Firebase, Node JS, Express JS, MongoDb and more.
+ 🌱 I'm Utkarsh Agrawal, a passionate software developer, crafting sleek Web Apps with expertise in React JS, React Native, Next JS 14, Firebase, Node JS, Express JS, MongoDb and more.
 
 
  </div>
@@ -20,7 +20,7 @@
     <!-- <a href="https://www.youtube.com/@TheTechzeen" target="_blank">
      <img src="https://img.shields.io/badge/YouTube-D71313?style=for-the-badge&logo=youtube&logoColor=white" />
   </a> -->
-  <a href="https://www.linkedin.com/in/farzeen-ali-533479204" >
+  <a href="https://www.linkedin.com/in/utkarsh-agrawal-a0338b32b" >
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </div>
