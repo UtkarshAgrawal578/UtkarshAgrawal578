@@ -18,7 +18,7 @@
 - 🚀 Building **end-to-end full stack projects**
 - 🎨 Designing **clean UI & smooth UX**
 - 🧠 Practicing **DSA & problem solving**
-- 🤖 Exploring **AI, ML & Smart Systems** (ANPR, Smart Parking, etc.)
+- 🤖 Exploring **GenAI AI-ML & Smart Systems** (ANPR, Smart Parking, etc.)
 - 📈 Learning new tech and **improving daily**
 
 🎯 **Goal:**  
