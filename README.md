@@ -44,7 +44,7 @@
 <br/>
 
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=react,javascript,express,nodejs,nextjs,tailwind,bootstrap" />
+    <img src="https://skillicons.dev/icons?i=react,javascript,express,nodejs,tailwind,bootstrap" />
     <br/>
     <img src="https://skillicons.dev/icons?i=mongodb,firebase,mysql,html,css,git,github,vscode" />
 </div>
